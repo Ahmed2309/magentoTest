@@ -1,0 +1,18 @@
+# Ignore environment-specific and generated files
+src/vendor/
+src/generated/
+src/pub/static/*
+!src/pub/static/.htaccess
+src/var/*
+!src/var/.htaccess
+src/node_modules/
+src/app/etc/env.php
+
+# Ignore IDE/project files
+.idea/
+.vscode/
+.DS_Store
+
+# Ignore other unnecessary files
+src/composer.lock
+.phpunit.result.cache
