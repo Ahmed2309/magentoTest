@@ -1,0 +1,8 @@
+{
+    "name": "vendor/luma-child",
+    "description": "Luma Child Theme",
+    "require": {
+        "php": "^7.3 || ^8.2"
+    },
+    "type": "magento2-theme"
+}

@@ -1,0 +1,22 @@
+services:
+  app:
+    image: markoshust/magento-nginx:1.24-0
+    ports:
+      - "80:8000"
+      - "443:8443"
+    depends_on:
+      - php
+      - db
+
+  php:
+    image: markoshust/magento-php:8.3-fpm-4
+    depends_on:
+      - db
+
+  db:
+    image: mariadb:11.4
+    environment:
+      MYSQL_ROOT_PASSWORD: your_password
+      MYSQL_DATABASE: magento
+      MYSQL_USER: magento
+      MYSQL_PASSWORD: your_password

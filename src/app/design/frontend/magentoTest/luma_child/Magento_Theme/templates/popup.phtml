@@ -1,0 +1,17 @@
+<div id="custom-popup" style="display:none;">
+    <h2>Welcome!</h2>
+    <p>This is my custom popup.</p>
+</div>
+
+<script>
+require(['jquery', 'Magento_Ui/js/modal/modal'], function($, modal) {
+    var options = {
+        type: 'popup',
+        responsive: true,
+        title: 'Hello, this is a Popup',
+        buttons: []
+    };
+    var popup = modal(options, $('#custom-popup'));
+    $('#custom-popup').modal('openModal');
+});
+</script>
