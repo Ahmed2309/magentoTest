@@ -1,4 +1,6 @@
-<?php /** @var $block \Magento\Catalog\Block\Product\ProductList\Related */ ?>
-<?php if ($block->getItems()->getSize()): ?>
-    <?= $block->getChildHtml() ?>
+<?php
+/** @var $block \Magento\Catalog\Block\Product\View\Description */
+$relatedBlock = $block->getLayout()->createBlock(\Magento\Catalog\Block\Product\ProductList\Related::class);
+if ($relatedBlock && $relatedBlock->getItems()->getSize()): ?>
+    <?= $relatedBlock->toHtml() ?>
 <?php endif; ?>

@@ -1,23 +1,18 @@
-<?xml version="1.0"?>
-<page layout="1column" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../../../lib/internal/Magento/Framework/View/Layout/etc/page_configuration.xsd">
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
     <body>
-        <!-- Remove the default related products block -->
-        <referenceBlock name="catalog.product.related" Remove="true" />
-
-
-        <!-- Add Related Products tab right after Reviews -->
         <referenceBlock name="product.info.details">
             <block class="Magento\Catalog\Block\Product\ProductList\Related"
-                   name="related.products.tab"
-                   template="Magento_Catalog::product/view/tabs/related.phtml"
-                   group="detailed_info"
-                   after="reviews.tab">
+                   name="product.info.related" 
+                   template="Magento_Catalog::product/list/items.phtml"
+                   after="product.info.description">
                 <arguments>
-                    <argument name="title" xsi:type="string" translate="true">Related Products</argument>
+                    <argument name="type" xsi:type="string">related</argument>
+                    <argument translate="true" name="title" xsi:type="string">Related Products</argument>
                 </arguments>
             </block>
         </referenceBlock>
-        </referenceBlock>
-
+        
+        <!-- Remove original related products -->
+        <referenceBlock name="catalog.product.related" remove="true"/>
     </body>
 </page>

@@ -3,5 +3,6 @@
       xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd"
       layout="1column">
     <body>
+<referenceBlock name="custom.popup" remove="true"/>
     </body>
 </page>
